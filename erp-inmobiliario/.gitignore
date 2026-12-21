@@ -1,0 +1,19 @@
+# Archivos compilados de Java
+*.class
+bin/
+out/
+
+# Archivos de IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+#Reglas
+RULES.md
